@@ -318,6 +318,10 @@ augroup gitSpaceInd "indent with spaces for these directories (git repo most oft
 	autocmd BufNewFile,BufRead /media/daten/coding/xournalpp/* set expandtab
 	autocmd BufNewFile,BufRead /media/daten/programme/cluttex_fork/* set expandtab shiftwidth=2 tabstop=2
 	autocmd FileType lilypond set expandtab shiftwidth=2 tabstop=2
+	autocmd FileType html set expandtab shiftwidth=4 tabstop=4
+	autocmd FileType css set expandtab shiftwidth=4 tabstop=4
+	autocmd FileType javascript set expandtab shiftwidth=4 tabstop=4
+	autocmd BufNewFile,BufRead *.pest set expandtab shiftwidth=4 tabstop=4
 	autocmd BufNewFile,BufRead /media/daten/education/studium/semester-09_m1/networkCoding/* set noexpandtab shiftwidth=8 tabstop=8
 	autocmd BufNewFile,BufRead /media/daten/education/studium/semester-09_m1/networkCoding/project/reportOverleaf/* set expandtab shiftwidth=4 tabstop=4
 	autocmd BufNewFile,BufRead /media/daten/education/studium/semester-09_m1/networkCoding/project/presentationOverleaf/* set expandtab shiftwidth=4 tabstop=4
@@ -325,6 +329,8 @@ augroup gitSpaceInd "indent with spaces for these directories (git repo most oft
 	" autocmd BufNewFile,BufRead /media/daten/education/studium/semester-09_m1/networkCoding/project/git/tumposter/* set expandtab shiftwidth=4 tabstop=4
 	autocmd BufNewFile,BufRead /media/daten/education/studium/semester-09_m1/networkCoding/project/git/paper/* let $VIMTEX_OUTPUT_DIRECTORY = 'build/paper.tex/paper'
 augroup end
+
+set conceallevel=0
 
 augroup spellStuff " set spell specific stuff
 	autocmd!
