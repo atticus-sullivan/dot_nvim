@@ -149,7 +149,8 @@ vim.lsp.enable{
 	"teal_ls",
 	"rust_analyzer",
 	"markdown_oxide",
-	"jedi_language_server",
+	"zuban",
+	"zls",
 }
 vim.diagnostic.config({
 	virtual_text = true,
